@@ -1,0 +1,8 @@
+Design: User flow diagrams
+Frontend: Reusable components
+Backend: API endpoints
+Testing: Unit tests
+Design: Wireframes
+Frontend: CSS utilities
+Backend: Database schema
+Testing: Integration tests

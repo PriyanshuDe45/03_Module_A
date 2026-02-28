@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorldSkills Web Technologies - Mini Test Project</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #f5f5f5;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 10px;
+            color: #333;
+        }
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        .module {
+            background: #fff;
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .module h2 {
+            border-bottom: 2px solid #333;
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            color: #222;
+        }
+        .tasks {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 10px;
+        }
+        .task-link {
+            display: block;
+            padding: 12px 15px;
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            border-radius: 4px;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.2s;
+        }
+        .task-link:hover {
+            background: #e9ecef;
+            border-color: #adb5bd;
+        }
+        .task-id {
+            font-weight: bold;
+            color: #007bff;
+        }
+        .task-level {
+            float: right;
+            font-size: 0.85em;
+            padding: 2px 8px;
+            border-radius: 3px;
+            background: #e9ecef;
+        }
+        .level-1 { background: #d4edda; color: #155724; }
+        .level-2 { background: #fff3cd; color: #856404; }
+        .level-3 { background: #f8d7da; color: #721c24; }
+        .task-name {
+            display: block;
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 4px;
+        }
+    </style>
+</head>
+<body>
+    <h1>WorldSkills Web Technologies</h1>
+    <p class="subtitle">Mini Test Project - Module A Speed Test</p>
+
+   
+    <section class="module">
+        <h2>Module A: Design Implementation</h2>
+        <div class="tasks">
+            <a href="A1/index.html" class="task-link">
+                <span class="task-id">A1</span>
+                <span class="task-level level-1">Level 1</span>
+                <span class="task-name">Status Rings</span>
+            </a>
+            <a href="A2/index.html" class="task-link">
+                <span class="task-id">A2</span>
+                <span class="task-level level-2">Level 2</span>
+                <span class="task-name">Responsive Feature Timeline</span>
+            </a>
+            <a href="A3/index.html" class="task-link">
+                <span class="task-id">A3</span>
+                <span class="task-level level-2">Level 1</span>
+                <span class="task-name">Layered Project Stage Cards
+                </span>
+            </a>
+        </div>
+    </section>
+
+   
+    <section class="module">
+        <h2>Module B: Front-end Development</h2>
+        <div class="tasks">
+            <a href="B1/index.html" class="task-link">
+                <span class="task-id">B1</span>
+                <span class="task-level level-1">Level 2</span>
+                <span class="task-name">Accesible Modal % Overlay</span>
+            </a>
+            <a href="B2/index.html" class="task-link">
+                <span class="task-id">B2</span>
+                <span class="task-level level-2">Level 1</span>
+                <span class="task-name">Task List with progres Bar</span>
+            </a>
+            <a href="B3/index.html" class="task-link">
+                <span class="task-id">B3</span>
+                <span class="task-level level-2">Level 1</span>
+                <span class="task-name">Smart Filter Chips</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="module">
+        <h2>Module C: Back-end Development</h2>
+        <div class="tasks">
+            <a href="C1/index.js" class="task-link">
+                <span class="task-id">C1</span>
+                <span class="task-level level-1">Level 1</span>
+                <span class="task-name">Simple Catalog Search API</span>
+            </a>
+            <a href="C2/index.js" class="task-link">
+                <span class="task-id">C2</span>
+                <span class="task-level level-2">Level 2</span>
+                <span class="task-name">Short Link Service</span>
+            </a>
+        </div>
+    </section>
+
+    
+</body>
+</html>

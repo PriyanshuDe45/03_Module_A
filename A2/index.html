@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A2</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #f3f3ff;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+    .card {
+        padding: 40px;
+        background-color: white;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        max-width: 900px;
+    }
+    .header {
+        text-align: center;
+        margin-bottom: 40px;
+    }
+    .header h1 {
+        color: #333;
+        margin-bottom: 8px;
+    }
+    .header p {
+        color: #666;
+    }
+    .cards {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+    .timeline-item {
+        flex: 1;
+        min-width: 180px;
+        text-align: center;
+        position: relative;
+    }
+    .timeline-item img {
+        width: 40px;
+        height: 40px;
+        margin-bottom: 15px;
+    }
+    .second-card {
+        background: #f8f9fa;
+        padding: 20px;
+        border-radius: 10px;
+    }
+    .date {
+        color: #4A90D9;
+        font-weight: bold;
+        font-size: 14px;
+        margin-bottom: 8px;
+    }
+    .second-card h3 {
+        color: #333;
+        margin-bottom: 8px;
+        font-size: 16px;
+    }
+    .second-card p {
+        color: #666;
+        font-size: 13px;
+        line-height: 1.4;
+    }
+    .timeline-item::after {
+        content: '';
+        position: absolute;
+        top: 20px;
+        right: -15px;
+        width: 30px;
+        height: 2px;
+        background: #ddd;
+    }
+    .timeline-item:last-child::after {
+        display: none;
+    }
+    @media (max-width: 768px) {
+        .cards {
+            flex-direction: column;
+        }
+        .timeline-item::after {
+            display: none;
+        }
+    }
+</style>
+<body>
+    <div class="card">
+        <div class="header">
+            <h1>Feature rollout timeline</h1>
+            <p>Upcoming product updates over the next four quarters</p>
+        </div>
+        <div class="cards">
+            <div class="timeline-item">
+                <img src="./circlar-tag.png" alt="">
+                <div class="second-card">
+                    <div class="date">Q1 2025</div>
+                    <h3>Onboarding revamp</h3>
+                    <p>Simplified sign-up, guided tours and contextual help for new users</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <img src="./circlar-tag.png" alt="">
+                <div class="second-card">
+                    <div class="date">Q2 2025</div>
+                    <h3>Team Workspace</h3>
+                    <p>Shared Projects, role-based access and activity feed for teams</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <img src="./circlar-tag.png" alt="">
+                <div class="second-card">
+                    <div class="date">Q3 2025</div>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Real-time KPIs, custom reports and export to common formats</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <img src="./circlar-tag.png" alt="">
+                <div class="second-card">
+                    <div class="date">Q4 2025</div>
+                    <h3>Mobile Offline Mode</h3>
+                    <p>Work without connectivity and sync changes when you are online</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

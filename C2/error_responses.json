@@ -1,0 +1,23 @@
+{
+  "invalid_url_example": {
+    "request": { "url": "ftp://notvalid" },
+    "response": {
+      "error": "Invalid URL",
+      "status": 400
+    }
+  },
+  "missing_url_field": {
+    "request": {},
+    "response": {
+      "error": "Missing 'url' field",
+      "status": 400
+    }
+  },
+  "redirect_not_found": {
+    "request": "/C2/r/unknown",
+    "response": {
+      "error": "Not found",
+      "status": 404
+    }
+  }
+}

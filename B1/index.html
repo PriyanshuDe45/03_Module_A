@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <title>B1</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #e0e0e4;
+            font-family: Arial, sans-serif;
+        }
+        #openBtn {
+            padding: 12px 24px;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            background: #4A90D9;
+            color: white;
+            border: none;
+        }
+        #openBtn:hover {
+            background: #357ABD;
+        }
+        #modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            justify-content: center;
+            align-items: center;
+        }
+        #modal.show {
+            display: flex;
+        }
+        .modal-content {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            min-width: 300px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        #closeBtn {
+            padding: 8px 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            background: #666;
+            color: white;
+            border: none;
+            margin-top: 15px;
+        }
+        #closeBtn:hover {
+            background: #444;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <button id="openBtn">Open modal</button>
+    </main>
+
+    <div id="modal">
+        <div class="modal-content">
+            <h2>Example modal</h2>
+            <br>
+            <p>This is a placeholder modal. Implement styles, overlay, and behaviour as required.</p>
+            <br>
+            <button id="closeBtn">Close</button>
+        </div>
+    </div>
+
+    <script>
+        const modal = document.getElementById('modal');
+        const openBtn = document.getElementById('openBtn');
+        const closeBtn = document.getElementById('closeBtn');
+
+        openBtn.addEventListener('click', function() {
+            modal.classList.add('show');
+        });
+
+        closeBtn.addEventListener('click', function() {
+            modal.classList.remove('show');
+        });
+
+        modal.addEventListener('click', function(e) {
+            if (e.target === modal) {
+                modal.classList.remove('show');
+            }
+        });
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape' && modal.classList.contains('show')) {
+                modal.classList.remove('show');
+            }
+        });
+    </script>
+</body>
+</html>

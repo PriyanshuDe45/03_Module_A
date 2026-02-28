@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A3</title>
+</head>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #e0e0e4;
+        font-family: Arial, sans-serif;
+        padding: 20px;
+    }
+    .container {
+        position: relative;
+        width: 400px;
+        height: 350px;
+    }
+    .stage-card {
+        position: absolute;
+        width: 100%;
+        padding: 25px;
+        background: white;
+        border-radius: 12px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        transition: transform 0.3s ease, box-shadow 0.3s ease, z-index 0.3s ease;
+        cursor: pointer;
+    }
+    .stage-card:hover {
+        transform: translateY(-30px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        z-index: 100 !important;
+    }
+    .card-1 {
+        top: 0;
+        z-index: 1;
+    }
+    .card-2 {
+        top: 40px;
+        z-index: 2;
+    }
+    .card-3 {
+        top: 80px;
+        z-index: 3;
+    }
+    .stage-label {
+        display: inline-block;
+        padding: 4px 12px;
+        background: #4A90D9;
+        color: white;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: bold;
+        margin-bottom: 12px;
+    }
+    .card-2 .stage-label {
+        background: #9B59B6;
+    }
+    .card-3 .stage-label {
+        background: #27AE60;
+    }
+    .stage-card h3 {
+        color: #333;
+        margin-bottom: 8px;
+        font-size: 20px;
+    }
+    .stage-card p {
+        color: #666;
+        font-size: 14px;
+        line-height: 1.5;
+    }
+    @media (max-width: 500px) {
+        .container {
+            width: 100%;
+        }
+    }
+</style>
+<body>
+    <div class="container">
+        <div class="stage-card card-1">
+            <span class="stage-label">Discovery</span>
+            <h3>Discovery Phase</h3>
+            <p>Research and define project requirements, target audience, and core objectives</p>
+        </div>
+        <div class="stage-card card-2">
+            <span class="stage-label">Design</span>
+            <h3>Design Phase</h3>
+            <p>Create wireframes, prototypes, and visual designs based on discoveries</p>
+        </div>
+        <div class="stage-card card-3">
+            <span class="stage-label">Delivery</span>
+            <h3>Delivery Phase</h3>
+            <p>Final development, testing, and launch of the completed project</p>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+# Example search queries:
+# (Your actual endpoint path may differ based on folder/port setup)
+
+C1/search?query=red
+C1/search?query=marker
+C1/search?query=usb
+C1/search?query=chair
+C1/search?query=folder
+C1/search?query=lap

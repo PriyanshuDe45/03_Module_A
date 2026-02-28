@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B3</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #e0e0e4;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .card {
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+            width: 450px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        .header h1 {
+            margin-bottom: 20px;
+            color: #333;
+        }
+        .filter {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        .filter-btn {
+            padding: 8px 16px;
+            font-size: 14px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            background: white;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .filter-btn:hover {
+            background: #f0f0f0;
+        }
+        .filter-btn.active {
+            background: #4A90D9;
+            color: white;
+            border-color: #4A90D9;
+        }
+        .reset-btn {
+            padding: 8px 16px;
+            font-size: 14px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            background: #666;
+            color: white;
+            cursor: pointer;
+        }
+        .reset-btn:hover {
+            background: #444;
+        }
+        .list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .item {
+            padding: 12px 15px;
+            background: #f8f9fa;
+            border-radius: 5px;
+            transition: all 0.2s ease;
+        }
+        .item:hover {
+            background: #e9ecef;
+        }
+        .item.hidden {
+            display: none;
+        }
+        .item-category {
+            font-size: 11px;
+            color: #888;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+        }
+        .item p {
+            color: #333;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="header">
+            <h1>Browse items</h1>
+        </div>
+        <div class="filter">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="Design">Design</button>
+            <button class="filter-btn" data-filter="Frontend">Frontend</button>
+            <button class="filter-btn" data-filter="Backend">Backend</button>
+            <button class="filter-btn" data-filter="Testing">Testing</button>
+            <button class="reset-btn" id="resetBtn">Reset Filters</button>
+        </div>
+        <div class="list">
+            <div class="item" data-category="Design">
+                <div class="item-category">Design</div>
+                <p>User Flow diagrams</p>
+            </div>
+            <div class="item" data-category="Frontend">
+                <div class="item-category">Frontend</div>
+                <p>Reusable components</p>
+            </div>
+            <div class="item" data-category="Backend">
+                <div class="item-category">Backend</div>
+                <p>API endpoints</p>
+            </div>
+            <div class="item" data-category="Testing">
+                <div class="item-category">Testing</div>
+                <p>Unit tests</p>
+            </div>
+            <div class="item" data-category="Design">
+                <div class="item-category">Design</div>
+                <p>Wireframes</p>
+            </div>
+            <div class="item" data-category="Frontend">
+                <div class="item-category">Frontend</div>
+                <p>CSS utilities</p>
+            </div>
+            <div class="item" data-category="Backend">
+                <div class="item-category">Backend</div>
+                <p>Database Schema</p>
+            </div>
+            <div class="item" data-category="Testing">
+                <div class="item-category">Testing</div>
+                <p>Integration tests</p>
+            </div>
+        </div>
+    </div>
+    <script>
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const resetBtn = document.getElementById('resetBtn');
+        const items = document.querySelectorAll('.item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                
+                const filter = btn.getAttribute('data-filter');
+                
+                items.forEach(item => {
+                    if (filter === 'all' || item.getAttribute('data-category') === filter) {
+                        item.classList.remove('hidden');
+                    } else {
+                        item.classList.add('hidden');
+                    }
+                });
+            });
+        });
+
+        resetBtn.addEventListener('click', () => {
+            filterBtns.forEach(b => b.classList.remove('active'));
+            filterBtns[0].classList.add('active');
+            
+            items.forEach(item => {
+                item.classList.remove('hidden');
+            });
+        });
+    </script>
+</body>
+</html>

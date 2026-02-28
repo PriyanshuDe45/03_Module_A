@@ -1,0 +1,42 @@
+{
+  "query_examples": [
+    {
+      "query": "red",
+      "response": {
+        "results": [
+          { "id": 1, "name": "Red notebook", "category": "stationery" }
+        ]
+      }
+    },
+    {
+      "query": "marker",
+      "response": {
+        "results": [
+          { "id": 2, "name": "Blue marker", "category": "stationery" }
+        ]
+      }
+    },
+    {
+      "query": "usb",
+      "response": {
+        "results": [
+          { "id": 3, "name": "USB charger", "category": "electronics" }
+        ]
+      }
+    },
+    {
+      "query": "folder",
+      "response": {
+        "results": [
+          { "id": 6, "name": "Green folder", "category": "stationery" }
+        ]
+      }
+    },
+    {
+      "query": "xyz",
+      "response": {
+        "results": []
+      }
+    }
+  ]
+}
